@@ -1,14 +1,5 @@
 // Restore the original bytes and content type for packed Forge assets.
-const packedAssets = {
-  "assets/cardset-BhEEMkxy.rkyv": {
-    "file": "assets/cardset-BhEEMkxy.rkyv.packed",
-    "type": "application/octet-stream"
-  },
-  "assets/forgeharness.js-BSPf_OlN.wasm": {
-    "file": "assets/forgeharness.js-BSPf_OlN.wasm.packed",
-    "type": "application/wasm"
-  }
-};
+const packedAssets = {"assets/forgeharness.js-VJ9rNXY4.wasm":{"file":"assets/forgeharness.js-VJ9rNXY4.wasm.packed","type":"application/wasm"}};
 const base = new URL(self.registration.scope);
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (event) => event.waitUntil(self.clients.claim()));
